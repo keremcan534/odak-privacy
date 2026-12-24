@@ -85,3 +85,9 @@ Privacy policy for **Arrow Words: Tea Break** (com.keremcan534.arrowwords): http
 Privacy policy for **Voicelle: Learn to Sing** (com.blackbluestudios.voicelle): https://keremcan534.github.io/odak-privacy/voicelle/
 
 Privacy policy for **Mirrora: Glow Up & Looksmax** (com.blackbluestudios.mirrora): https://keremcan534.github.io/odak-privacy/mirrora/
+
+Privacy policy for **Dosetide: GLP-1 Shot Tracker** (com.blackbluestudios.dosetide): https://keremcan534.github.io/odak-privacy/dosetide/
+
+Privacy policy for **Clickwag: Dog Training Clicker** (com.blackbluestudios.clickwag): https://keremcan534.github.io/odak-privacy/clickwag/
+
+Privacy policy for **Lithely: Stretch & Flexibility** (com.blackbluestudios.lithely): https://keremcan534.github.io/odak-privacy/lithely/
