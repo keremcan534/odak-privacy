@@ -81,3 +81,7 @@ Privacy policy for **Box Sort: Shelf Packing Puzzle** (com.keremcan534.cargopani
 ## Arrow Words: Tea Break (Çengel Bulmaca: Çay Molası)
 
 Privacy policy for **Arrow Words: Tea Break** (com.keremcan534.arrowwords): https://keremcan534.github.io/odak-privacy/arrow-words/
+
+Privacy policy for **Voicelle: Learn to Sing** (com.blackbluestudios.voicelle): https://keremcan534.github.io/odak-privacy/voicelle/
+
+Privacy policy for **Mirrora: Glow Up & Looksmax** (com.blackbluestudios.mirrora): https://keremcan534.github.io/odak-privacy/mirrora/
